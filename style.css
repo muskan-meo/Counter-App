@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        radial-gradient(circle at top left, #f3e5cf, transparent 50%),
+        linear-gradient(160deg, #e2c8a3, #c8a273);
+    font-family: "Courier New", Courier, monospace;
+}
+
+.container {
+    width: 320px;
+    height: 490px;
+    background-color: #fbf7ef;
+    border: 2px solid #2b2918;
+    border-radius: 18px;
+    padding: 0 22px 24px;
+    box-shadow: 8px 8px 0 #2b2118;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container > h1:first-child {
+    width: calc(100% + 44px);
+    margin: 0;
+    padding: 14px 16px;
+    font-size: 1.25rem;
+    letter-spacing: 0.14em;
+    text-align: center;
+    color: #fbf7ef;
+    background-color: #2b2118;
+    border-bottom: 3px dashed #e2c8a3;
+}
+
+#count {
+    margin: auto 0 18px;
+    width: 100%;
+    padding: 14px 0;
+    text-align: center;
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #fef08a;
+    background-color: #18181b;
+    border: 2px solid #2b2118;
+    border-radius: 12px;
+    box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.55);
+}
+
+.btn {
+    margin-bottom: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn button {
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 1.15rem;
+    border: 2px solid #2b2118;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+.btn button:active {
+    transform: translate(3px, 3px);
+    box-shadow: 0 0 0 #2b2118 !important;
+}
+
+#increment {
+    width: 52px;
+    height: 46px;
+    background-color: #066428;
+    color: #052e16;
+    box-shadow: 3px 3px 0 #2b2118;
+}
+
+#reset {
+    height: 46px;
+    padding: 0 16px;
+    font-size: 0.95rem;
+    background-color: #f3e5cf;
+    color: #2b2118;
+    box-shadow: 3px 3px 0 #2b2118;
+}
+
+#decrement {
+    width: 52px;
+    height: 46px;
+    background-color: #e60d0d;
+    color: #ffffff;
+    box-shadow: 3px 3px 0 #2b2118;
+}
